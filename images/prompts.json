@@ -1,0 +1,422 @@
+{
+  "sortie": "images/generated",
+  "produits": [
+    {
+      "id": "01",
+      "nom": "Site — hero",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/hero-riyadh-tower",
+          "role": "principale",
+          "sujet": "hero (3:4)",
+          "prompt": "Editorial architectural photograph of a Grade A office tower in Riyadh at deep blue-hour dusk, composed for a TALL VERTICAL CROP. Low three-quarter angle looking up the corner of the tower so it rises through the frame; the full crown of the building is inside the frame with generous empty sky above it in the top third. Facade of bronze-tinted glazing between deep vertical limestone fins in warm bone tones, interior floors glowing warm amber. A low burnt-clay stone garden wall and lit date palms across the base. Deep pine-green sky graduating to warm clay at the horizon. Absolutely no navy and no gold. No people, no legible signage or branding. Calm, institutional, expensive. Ultra-sharp, tilt-shift corrected verticals, 24mm, high dynamic range.\n\nFRAMING — PORTRAIT 2:3.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "nom": "Site — aboutPartners",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/about-partners-room",
+          "role": "principale",
+          "sujet": "aboutPartners (21:9)",
+          "prompt": "Editorial interior photograph, wide 21:9 crop, of a partners' meeting room in a premium institutional real estate firm. Long solid oak table, deep pine-green leather chairs, a monolithic bone limestone wall, one burnt-clay woven textile panel, tall windows with linen sheers diffusing strong daylight, a low shelf of bound documents. Empty of people. Architectural Digest quality, warm earth palette of bone, clay and deep green, no gold, no navy, no glass-and-chrome corporate cliché.\n\nFRAMING — LANDSCAPE 3:2. Compose for a wide central band — the top and bottom sixths will be cropped away, so keep the subject clear of them.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "nom": "Site — contactAerial",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/contact-riyadh-aerial",
+          "role": "principale",
+          "sujet": "contactAerial (21:9)",
+          "prompt": "High aerial photograph, wide 21:9 crop, of the Riyadh business district along King Fahd Road at dusk. Dense towers in warm bone and sand tones, long shadows, ribbon of road with light trails, deep pine-green sky graduating to burnt clay at the horizon, faint desert haze. No text overlays, no logos. Restrained editorial colour grade in the same bone / clay / deep-green palette. Sharp, cinematic, calm.\n\nFRAMING — LANDSCAPE 3:2. Compose for a wide central band — the top and bottom sixths will be cropped away, so keep the subject clear of them.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "nom": "Site — ctaConsultation",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/cta-consultation",
+          "role": "principale",
+          "sujet": "ctaConsultation (4:5)",
+          "prompt": "Editorial still-life photograph, vertical 4:5 crop, of an institutional portfolio review in progress: a bone limestone table edge, a fanned asset schedule and a lease summary printed on warm off-white paper, a deep pine-green folio, a burnt-clay ceramic cup, a fountain pen, raking late-afternoon light casting long soft shadows. No faces, no hands, no legible text on the documents, no branding. Warm earth palette, quiet and expensive, shallow depth of field.\n\nFRAMING — PORTRAIT 2:3.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "nom": "Site — categoryOffice",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/category-office",
+          "role": "principale",
+          "sujet": "categoryOffice (16:10)",
+          "prompt": "Editorial architectural photograph of a Grade A office district in Riyadh at late afternoon: two bone-limestone office towers with deep vertical fins seen across a landscaped plaza, long shadows, mature ghaf trees, a reflecting channel. Deep pine-green sky, warm clay light on the stone. No people, no signage. Wide 35mm, institutional and calm.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "nom": "Site — categoryMixed",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/category-mixed",
+          "role": "principale",
+          "sujet": "categoryMixed (16:10)",
+          "prompt": "Editorial architectural photograph of a contemporary Gulf mixed-use block at golden hour, seen from across the street: retail glazing at ground level, residential and office floors above stepping back with planted terraces, precast bone stone with deep geometric mashrabiya screens, burnt-clay fabric awnings, date palms along the pavement. No people, no legible branding. Wide 28mm, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "nom": "Site — categoryIndustrial",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/category-industrial",
+          "role": "principale",
+          "sujet": "categoryIndustrial (16:10)",
+          "prompt": "Aerial editorial photograph of a modern logistics estate in the Saudi desert at first light: several long warehouse units with deep pine-green roofs and bone metal walls, wide concrete yards, trailer bays, a highway corridor along one edge, ochre desert ground and low scrub. Clean geometric composition, long shadows, warm earth palette, no text.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "nom": "Site — categoryRetail",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/category-retail",
+          "role": "principale",
+          "sujet": "categoryRetail (16:10)",
+          "prompt": "Editorial photograph of a premium open-air retail and hospitality quarter at dusk: bush-hammered bone limestone facades, deep pine-green steel canopies, warm-lit shopfronts, a wide stone-paved promenade with burnt-clay planters and olive trees, a shallow water channel reflecting the light. No people, no legible signage. Wide 28mm, upscale and calm.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "nom": "Site — ogDefault",
+      "dossier": "site",
+      "images": [
+        {
+          "fichier": "site/og-default",
+          "role": "principale",
+          "sujet": "ogDefault (1.91:1)",
+          "prompt": "Wide editorial architectural photograph of the Riyadh skyline at blue-hour dusk, shot long from across the city: bone and sand-toned towers catching the last warm light, deep pine-green sky above, a band of burnt-clay glow at the horizon, faint desert haze. Composed for a very wide crop with the skyline across the central third and clean empty sky above. No text, no logos, no people. Cinematic, restrained, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2. Compose for a wide central band — the top and bottom eighths will be cropped away, so keep the subject clear of them.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "nom": "Olaya Financial Tower",
+      "dossier": "olaya-financial-tower",
+      "images": [
+        {
+          "fichier": "assets/olaya-financial-tower-01",
+          "role": "principale",
+          "sujet": "Olaya Financial Tower exterior at dusk with vertical limestone fins",
+          "prompt": "Editorial architectural photograph of a 34-storey Grade A office tower in Riyadh at blue-hour dusk, shot from a low three-quarter angle across a wide boulevard. Facade of unitised bronze-tinted glazing framed by deep vertical limestone fins in warm bone tones; interior floors glowing warm. Overall colour grade: deep pine-green sky, burnt clay reflections, bone-coloured stone. Calm, institutional, no people, no visible branding, ultra-sharp, 35mm, high dynamic range.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/olaya-financial-tower-02",
+          "role": "declinaison",
+          "sujet": "Double-height lobby in limestone and dark timber",
+          "prompt": "Premium double-height office lobby interior, limestone floor and walls, deep pine-green lacquered reception volume, burnt-clay leather bench seating, dark oiled timber slats, indirect warm lighting, a single large abstract textile artwork. Wide symmetrical view, no people, architectural digest quality, warm bone and clay palette, no navy, no gold.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/olaya-financial-tower-03",
+          "role": "declinaison",
+          "sujet": "Open-plan office floorplate with city view",
+          "prompt": "Empty Grade A open-plan office floorplate, floor-to-ceiling glazing overlooking a hazy Riyadh skyline at golden hour, exposed raised-access floor edge, bone-coloured carpet, matte clay-orange accent column, linear recessed lighting. Wide angle, no people, crisp, editorial, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "nom": "Rawdah Mixed-Use Quarter",
+      "dossier": "rawdah-mixed-use-quarter",
+      "images": [
+        {
+          "fichier": "assets/rawdah-mixed-use-quarter-01",
+          "role": "principale",
+          "sujet": "Mixed-use quarter courtyard with stone colonnade",
+          "prompt": "Editorial architectural photograph of a contemporary Saudi mixed-use development courtyard at golden hour: precast bone-limestone facade with deep geometric mashrabiya screens casting long shadows, ground-floor retail glazing, planted date palms, warm clay-toned paving. Twelve storeys stepping back above. No people, no branding, wide 24mm view, warm earth palette of bone, clay and deep green, premium and calm.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/rawdah-mixed-use-quarter-02",
+          "role": "declinaison",
+          "sujet": "Retail arcade beneath the residential decks",
+          "prompt": "Interior retail arcade of a premium mixed-use building, double-height, bone limestone floors, deep pine-green steel shopfront frames, warm clay fabric awnings, indirect cove lighting, a slatted timber ceiling. Empty of people, early morning light, editorial architectural photography, warm earth palette, no gold, no navy.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/rawdah-mixed-use-quarter-03",
+          "role": "declinaison",
+          "sujet": "Serviced apartment interior with courtyard view",
+          "prompt": "Premium serviced apartment living room interior overlooking a planted courtyard, bone plaster walls, deep pine-green upholstered sofa, burnt-clay ceramic accents, oiled oak floors, linen curtains diffusing strong daylight, minimal styling. No people, architectural digest quality, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "nom": "Sudair Logistics Park",
+      "dossier": "sudair-logistics-park",
+      "images": [
+        {
+          "fichier": "assets/sudair-logistics-park-01",
+          "role": "principale",
+          "sujet": "Logistics park exterior with loading docks at dawn",
+          "prompt": "Editorial wide photograph of a modern Saudi logistics warehouse park at dawn: long horizontal metal-clad facade in bone and warm grey, a rhythmic row of loading dock doors painted deep pine green, one clay-orange accent door, vast clean concrete yard, low desert horizon and pale sky. No people, no logos, high detail, 35mm, cinematic but restrained, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/sudair-logistics-park-02",
+          "role": "declinaison",
+          "sujet": "Warehouse interior with 12-metre clear height",
+          "prompt": "Interior of an empty modern high-bay distribution warehouse, 12 metre clear height, white steel portal frame, polished concrete floor with clay-orange line marking, ESFR sprinkler pipework, daylight from roof lights forming soft pools. Deep one-point perspective, no people, no pallets, crisp architectural photography.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/sudair-logistics-park-03",
+          "role": "declinaison",
+          "sujet": "Aerial view of the park and freight corridor",
+          "prompt": "High aerial drone photograph of a rectangular logistics park in the Saudi desert at golden hour: six warehouse units with pine-green roofs, wide concrete yards, trailer bays, a highway corridor along one edge, ochre desert ground. Clean geometric composition, long shadows, warm earth palette, no text.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "nom": "Khobar Waterfront Parade",
+      "dossier": "khobar-waterfront-retail",
+      "images": [
+        {
+          "fichier": "assets/khobar-waterfront-retail-01",
+          "role": "principale",
+          "sujet": "Waterfront retail parade at blue hour",
+          "prompt": "Editorial photograph of a three-storey waterfront retail parade on the Arabian Gulf at blue hour: warm coral-bone stone facade, deep timber soffits, glowing shopfronts with pine-green frames, a wide promenade and calm water reflecting warm light. No people, no legible branding, wide 28mm, premium and restrained, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/khobar-waterfront-retail-02",
+          "role": "declinaison",
+          "sujet": "Terrace seating overlooking the water",
+          "prompt": "Empty premium restaurant terrace overlooking the sea at sunset, bone stone paving, clay-orange fabric parasols, deep green planters with olive trees, dark timber slatted screens, warm low sunlight. No people, editorial hospitality photography, warm earth palette, no gold.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/khobar-waterfront-retail-03",
+          "role": "declinaison",
+          "sujet": "Retail unit interior shell with sea view",
+          "prompt": "Interior of an empty premium retail unit ready for fit-out, polished concrete floor, exposed services painted deep pine green, full-height glazing framing a sea view, warm afternoon light, bone-coloured walls, one clay-orange painted end wall. No people, clean architectural photograph.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "nom": "DIFC Gate Annexe",
+      "dossier": "difc-gate-annexe",
+      "images": [
+        {
+          "fichier": "assets/difc-gate-annexe-01",
+          "role": "principale",
+          "sujet": "DIFC office building exterior with bronze reveals",
+          "prompt": "Editorial architectural photograph of an eleven-storey stone-clad office building in a financial district at dusk, warm bone limestone cladding with deep recessed window reveals, glowing interiors, a paved plaza with mature ghaf trees in foreground. Deep green-grey sky, clay-toned uplighting. No people, no branding, 35mm, institutional and restrained.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/difc-gate-annexe-02",
+          "role": "declinaison",
+          "sujet": "Executive meeting suite overlooking the district",
+          "prompt": "Premium executive boardroom interior, long solid oak table, deep pine-green leather chairs, bone plaster walls, one burnt-clay textile panel, floor-to-ceiling glazing overlooking a financial district skyline in haze. Warm afternoon light, no people, architectural digest quality, no gold, no navy.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/difc-gate-annexe-03",
+          "role": "declinaison",
+          "sujet": "Reception with stone counter and slatted screen",
+          "prompt": "Office building reception area, monolithic bone limestone counter, dark oiled timber slatted wall, deep pine-green rug, burnt-clay accent stool, recessed linear lighting, polished terrazzo floor. Empty, symmetrical wide shot, editorial architectural photography, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "nom": "Dhahran Techno Campus",
+      "dossier": "dhahran-techno-campus",
+      "images": [
+        {
+          "fichier": "assets/dhahran-techno-campus-01",
+          "role": "principale",
+          "sujet": "Low-rise campus exterior with perforated shading screen",
+          "prompt": "Editorial architectural photograph of a low-rise five-storey corporate research campus in the Saudi Eastern Province, late afternoon: horizontal bone limestone volumes with a perforated bronze-clay shading screen casting geometric shadows, reflecting pool, mature palms, deep green landscaping. No people, no branding, wide 24mm, warm earth palette, institutional calm.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/dhahran-techno-campus-02",
+          "role": "declinaison",
+          "sujet": "Shaded internal courtyard between buildings",
+          "prompt": "Shaded internal courtyard of a corporate campus, bone stone paving, a deep pine-green pergola of steel and timber, water channel, olive and date palms, strong midday shadows. Empty of people, architectural photography, warm earth palette, restrained and premium.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/dhahran-techno-campus-03",
+          "role": "declinaison",
+          "sujet": "Laboratory wing interior",
+          "prompt": "Clean modern corporate laboratory interior, white benching, stainless fittings, exposed services painted deep pine green, polished resin floor, one clay-orange accent door, daylight from clerestory windows. No people, crisp architectural photograph, warm neutral palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "nom": "Jeddah Cold Chain Terminal",
+      "dossier": "jeddah-cold-chain-terminal",
+      "images": [
+        {
+          "fichier": "assets/jeddah-cold-chain-terminal-01",
+          "role": "principale",
+          "sujet": "Cold chain terminal exterior with sealed dock doors",
+          "prompt": "Editorial photograph of a modern cold-storage logistics terminal exterior at early morning: long insulated metal facade in bone white with a deep pine-green plinth, 22 sealed dock doors with clay-orange bumpers, refrigerated trailers absent, wide concrete apron, hazy coastal light. No people, no logos, wide 35mm, warm earth palette, crisp and industrial.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/jeddah-cold-chain-terminal-02",
+          "role": "declinaison",
+          "sujet": "Frozen chamber interior with racking",
+          "prompt": "Interior of an empty modern frozen storage chamber, tall clay-orange steel racking, white insulated panel walls and ceiling, polished concrete floor, cold blue-white LED lighting balanced against warm accents, faint mist. No people, deep perspective, crisp industrial architectural photography.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/jeddah-cold-chain-terminal-03",
+          "role": "declinaison",
+          "sujet": "Dispatch corridor and control room",
+          "prompt": "Cold-chain dispatch corridor with a glazed control room, deep pine-green painted steel structure, bone insulated panels, clay-orange floor line marking, monitoring screens showing temperature graphs, warm interior light. No people, editorial industrial photography.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "nom": "Al Malqa Boulevard",
+      "dossier": "malqa-boulevard-retail",
+      "images": [
+        {
+          "fichier": "assets/malqa-boulevard-retail-01",
+          "role": "principale",
+          "sujet": "Neighbourhood retail strip at dusk",
+          "prompt": "Editorial photograph of a premium two-storey neighbourhood retail strip in north Riyadh at dusk: bush-hammered bone limestone facade, deep pine-green steel canopy, warm-lit shopfronts, timber louvres, clay-orange planters with olive trees, clean paved forecourt. No people, no legible signage, wide 28mm, warm earth palette, calm and upscale.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/malqa-boulevard-retail-02",
+          "role": "declinaison",
+          "sujet": "Covered food and beverage terrace",
+          "prompt": "Empty covered outdoor dining terrace of a premium retail strip in the evening, bone stone paving, deep pine-green steel pergola with timber slats, warm string-free recessed lighting, clay-orange upholstered banquettes, planted olive trees. No people, editorial hospitality photography, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/malqa-boulevard-retail-03",
+          "role": "declinaison",
+          "sujet": "Vacant retail unit ready for fit-out",
+          "prompt": "Interior of an empty retail unit ready for tenant fit-out, bone-painted walls, polished concrete floor, exposed ceiling services painted deep pine green, full-height shopfront glazing with a view to a planted forecourt, warm daylight. No people, clean architectural photograph.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "nom": "Yas Commercial Pavilion",
+      "dossier": "yas-commercial-pavilion",
+      "images": [
+        {
+          "fichier": "assets/yas-commercial-pavilion-01",
+          "role": "principale",
+          "sujet": "Architectural render of the pavilion exterior",
+          "prompt": "Premium architectural visualisation of a six-storey leisure-led mixed-use pavilion under a warm evening sky: sculpted bone-concrete volumes, deep pine-green metal fins, burnt-clay soffits, generous glazed retail base, planted terraces, reflective water feature. No people, no branding, three-quarter wide view, photoreal render quality, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/yas-commercial-pavilion-02",
+          "role": "declinaison",
+          "sujet": "Construction progress on the pavilion structure",
+          "prompt": "Editorial construction photograph of a concrete-frame commercial building under construction at golden hour, tower crane, clean formwork, exposed slab edges, orange safety netting reading as burnt clay, desert dust haze, no workers visible. Restrained documentary style, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/yas-commercial-pavilion-03",
+          "role": "declinaison",
+          "sujet": "Render of the double-height retail atrium",
+          "prompt": "Architectural visualisation of a double-height retail atrium interior, bone terrazzo floor, deep pine-green balustrades, warm timber slat ceiling, burnt-clay accent walls, skylight washing daylight down. Empty of people, photoreal render, warm earth palette, no gold.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "nom": "Riyadh North Distribution Hub",
+      "dossier": "riyadh-north-distribution-hub",
+      "images": [
+        {
+          "fichier": "assets/riyadh-north-distribution-hub-01",
+          "role": "principale",
+          "sujet": "Distribution hub under construction",
+          "prompt": "Editorial construction photograph of a large steel-frame distribution warehouse under construction on the outskirts of Riyadh at golden hour: exposed steel portal frames, partially clad bone-white walls, wide graded concrete yard, mobile crane, desert horizon, warm dust haze. No workers visible, restrained documentary style, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/riyadh-north-distribution-hub-02",
+          "role": "declinaison",
+          "sujet": "Render of the completed hub and van deck",
+          "prompt": "Photoreal architectural render of a completed last-mile distribution hub: four warehouse units with bone metal cladding, deep pine-green dock door bands, a covered van deck, solar panels across the roof, wide clean yards, low desert landscaping. Aerial three-quarter view, golden hour, no branding, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/riyadh-north-distribution-hub-03",
+          "role": "declinaison",
+          "sujet": "Interior render of a last-mile sortation floor",
+          "prompt": "Photoreal interior render of an empty last-mile sortation warehouse, 11 metre clear height, white steel frame, polished concrete floor with clay-orange marking, roof-light daylight, deep pine-green dock door interiors. Deep perspective, no people, no equipment, crisp and clean.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "nom": "Corniche Hospitality Block",
+      "dossier": "corniche-hospitality-block",
+      "images": [
+        {
+          "fichier": "assets/corniche-hospitality-block-01",
+          "role": "principale",
+          "sujet": "Hospitality block on the Corniche at sunset",
+          "prompt": "Editorial architectural photograph of an eight-storey upper-upscale hotel on the Jeddah Corniche at sunset: bone limestone and deep pine-green metal facade with sculpted balconies, glowing two-level retail podium, palm-lined promenade, Red Sea beyond, warm clay-toned sky. No people, no branding, wide 28mm, premium and restrained.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/corniche-hospitality-block-02",
+          "role": "declinaison",
+          "sujet": "Hotel lobby lounge with sea view",
+          "prompt": "Upper-upscale hotel lobby lounge interior, bone plaster and limestone, deep pine-green velvet seating, burnt-clay leather accents, dark timber screens, tall glazing to a sunset sea view, sculptural pendant lights, woven rug. No people, architectural digest quality, warm earth palette, no gold.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/corniche-hospitality-block-03",
+          "role": "declinaison",
+          "sujet": "Guest room with balcony over the water",
+          "prompt": "Premium hotel guest room interior, bone plaster walls, deep pine-green headboard wall, burnt-clay throw, oiled oak floor, linen curtains, open door to a balcony overlooking the Red Sea at golden hour. No people, editorial hospitality photography, warm earth palette.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "nom": "Gateway Offices, West Riyadh",
+      "dossier": "qiddiya-gateway-offices",
+      "images": [
+        {
+          "fichier": "assets/qiddiya-gateway-offices-01",
+          "role": "principale",
+          "sujet": "Render of the office building on the western corridor",
+          "prompt": "Photoreal architectural render of a sixteen-storey headquarters office building at golden hour: bone limestone piers with deep recessed bronze-clay glazing, a two-level amenity podium with planted terraces, sculptural entrance canopy in deep pine green, wide landscaped forecourt with desert planting. No people, no branding, three-quarter view, warm earth palette, institutional.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/qiddiya-gateway-offices-02",
+          "role": "declinaison",
+          "sujet": "Render of the amenity podium terrace",
+          "prompt": "Photoreal render of a corporate amenity terrace on a podium roof: bone stone paving, deep pine-green pergola, burnt-clay lounge seating, olive and acacia planting, city skyline in warm haze beyond. Empty of people, late afternoon light, warm earth palette, premium and calm.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        },
+        {
+          "fichier": "assets/qiddiya-gateway-offices-03",
+          "role": "declinaison",
+          "sujet": "Render of the headquarters entrance hall",
+          "prompt": "Photoreal render of a triple-height headquarters entrance hall, monolithic bone limestone walls, a floating dark timber stair, deep pine-green feature volume, burnt-clay bench seating, daylight raking from a slot skylight. Empty of people, architectural render quality, warm earth palette, no gold.\n\nFRAMING — LANDSCAPE 3:2.\n\nPALETTE — strict. Warm earth only: bone limestone, burnt clay terracotta, deep pine green, sage. NO navy blue anywhere. NO gold, NO brass, NO champagne metallics. This is the single most important constraint.\nNEVER RENDER — no text, no lettering, no signage, no logos, no watermarks, no people, no caption bands, no borders, no UI overlays.\nFEEL — institutional, calm, expensive, restrained. Editorial architectural photography, full-frame, high dynamic range, natural light."
+        }
+      ]
+    }
+  ]
+}
