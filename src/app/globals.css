@@ -1,26 +1,418 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ==========================================================================
+   RAWNAQ — Design System
+   Palette : "Najdi Earth" — deep pine, burnt clay, limestone & bone.
+             (Deliberately NOT the navy + gold default of the region.)
+   Type    : Fraunces (Latin display) / Reem Kufi (Arabic display)
+             IBM Plex Sans (Latin body) / IBM Plex Sans Arabic (Arabic body)
+   Motion  : curves and durations follow Emil Kowalski's animation standards —
+             strong custom easings, transform/opacity/clip-path only, press
+             feedback on everything pressable, hover gated to fine pointers.
+   ========================================================================== */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@custom-variant rtl (&:where([dir="rtl"], [dir="rtl"] *));
+@custom-variant ltr (&:where([dir="ltr"], [dir="ltr"] *));
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@theme {
+  /* ---- Colour ---------------------------------------------------------- */
+  --color-ink: #111611;
+  --color-ink-soft: #2a3128;
+  --color-stone: #6a6f62;
+  --color-stone-light: #9a9c8f;
+
+  --color-pine: #17301f;
+  --color-pine-deep: #0d1e14;
+  --color-pine-light: #24462f;
+  --color-moss: #3f5a45;
+  --color-sage: #8fa087;
+
+  --color-clay: #c0562f;
+  --color-clay-deep: #98401f;
+  --color-clay-soft: #e8a882;
+
+  --color-bone: #f1ede4;
+  --color-paper: #faf8f2;
+  --color-limestone: #e0d8c8;
+  --color-limestone-deep: #cfc4ae;
+
+  /* ---- Typography ------------------------------------------------------
+     Tracking is size-specific: large display text needs negative tracking
+     (letters read too far apart as they grow), body copy sits near zero. */
+  --text-display-1: clamp(2.9rem, 8.4vw, 8.75rem);
+  --text-display-1--line-height: 0.9;
+  --text-display-1--letter-spacing: -0.03em;
+  --text-display-2: clamp(2.25rem, 5.4vw, 4.75rem);
+  --text-display-2--line-height: 0.98;
+  --text-display-2--letter-spacing: -0.025em;
+  --text-display-3: clamp(1.65rem, 3.2vw, 2.75rem);
+  --text-display-3--line-height: 1.08;
+  --text-display-3--letter-spacing: -0.015em;
+
+  /* ---- Motion ----------------------------------------------------------
+     The built-in CSS easings are too weak to read as intentional. These
+     override Tailwind's defaults, so every `ease-out` in the codebase gets
+     the strong curve without touching a component. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --animate-marquee: marquee 110s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme inline {
+  --font-display: var(--font-stack-display);
+  --font-body: var(--font-stack-body);
+  --font-sans: var(--font-stack-body);
+}
+
+/* ==========================================================================
+   Font stacks — swapped wholesale by writing direction.
+   Arabic never borrows the Latin display face; it gets a face drawn for the
+   script (Reem Kufi) at its own weight and rhythm.
+   ========================================================================== */
+:root {
+  --font-stack-display: var(--font-fraunces), "Times New Roman", serif;
+  --font-stack-body: var(--font-plex-sans), var(--font-plex-arabic), system-ui,
+    sans-serif;
+}
+
+html[dir="rtl"] {
+  --font-stack-display: var(--font-reem-kufi), var(--font-plex-arabic), serif;
+  --font-stack-body: var(--font-plex-arabic), var(--font-plex-sans), system-ui,
+    sans-serif;
+
+  /* Arabic needs more vertical room and a slightly larger optical size to
+     stay legible at the same measure as Latin. */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.7;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.85;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.95;
+  --text-lg: 1.1875rem;
+  --text-lg--line-height: 1.9;
+  --text-xl: 1.3125rem;
+  --text-xl--line-height: 1.75;
+  --text-2xl: 1.5625rem;
+  --text-2xl--line-height: 1.6;
+
+  /* Arabic ascenders and descenders travel further than Latin ones, so the
+     display sizes need looser leading — and no negative tracking at all,
+     which would break the joins. */
+  --text-display-1--line-height: 1.22;
+  --text-display-1--letter-spacing: 0;
+  --text-display-2--line-height: 1.28;
+  --text-display-2--letter-spacing: 0;
+  --text-display-3--line-height: 1.45;
+  --text-display-3--letter-spacing: 0;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-bone);
+    color: var(--color-ink);
+    font-family: var(--font-stack-body);
+    font-feature-settings: "kern", "liga", "calt";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  /* Fraunces carries optical-size, softness and "wonk" axes. Letting opsz
+     track the rendered size is what keeps the display cuts from looking like
+     an enlarged text face; WONK gives the large sizes their character. */
+  .font-display,
+  h1,
+  h2,
+  h3 {
+    font-optical-sizing: auto;
+  }
+
+  [dir="ltr"] .font-display {
+    font-variation-settings:
+      "SOFT" 0,
+      "WONK" 1;
+  }
+
+  /* --- Arabic script corrections --------------------------------------- */
+  /* Letter-spacing is destructive to Arabic: it pulls apart glyphs that are
+     meant to join. Every tracking utility is neutralised in RTL. */
+  [dir="rtl"] [class*="tracking-"],
+  [dir="rtl"] [class*="tracking-"] * {
+    letter-spacing: 0 !important;
+  }
+
+  /* Arabic has no letter case — uppercase transforms are a no-op at best and
+     a rendering hazard at worst. */
+  [dir="rtl"] .uppercase {
+    text-transform: none;
+  }
+
+  /* Arabic numerals stay Latin (standard in Gulf corporate documents) and
+     tabular so figure columns align. */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+
+  ::selection {
+    background-color: var(--color-clay);
+    color: var(--color-paper);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-clay);
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+}
+
+@layer components {
+  /* --- Press feedback ---------------------------------------------------
+     Every pressable element confirms it heard the user, instantly. `:active`
+     is a real press on touch, so this needs no pointer gating. */
+  .pressable {
+    transition: transform 160ms var(--ease-out);
+  }
+  .pressable:active {
+    transform: scale(0.97);
+  }
+
+  /* Directional glyphs (arrows, chevrons, carets) physically flip in RTL. */
+  [dir="rtl"] .mirror-rtl {
+    transform: scaleX(-1);
+  }
+
+  /* Marquees travel with the reading direction. */
+  [dir="rtl"] .marquee-track {
+    animation-direction: reverse;
+  }
+
+  /* Editorial eyebrow: hairline + small caps label. */
+  .eyebrow {
+    font-size: 0.6875rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  [dir="rtl"] .eyebrow {
+    font-size: 0.8125rem;
+    letter-spacing: 0;
+    text-transform: none;
+    font-weight: 600;
+  }
+
+  /* Paper grain — keeps large flat fields from looking synthetic. */
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.4;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+  }
+
+  /* Underline that draws in from the reading-start edge. */
+  .link-rule {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    background-position: left 100%;
+    transition: background-size 320ms var(--ease-out);
+  }
+  [dir="rtl"] .link-rule {
+    background-position: right 100%;
+  }
+
+  /* A progress fill grows from the reading start, so its origin flips too. */
+  .progress-fill {
+    transform-origin: left center;
+  }
+  [dir="rtl"] .progress-fill {
+    transform-origin: right center;
+  }
+
+  /* Vertical rail label used down the side of editorial sections. */
+  .rail-label {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+  [dir="rtl"] .rail-label {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+
+  /* --- Scroll reveals ---------------------------------------------------
+     Marketing surfaces only, and fired once. Two shapes: a soft rise for
+     blocks of copy, and a clip-path wipe for imagery, which reads as the
+     frame being uncovered rather than faded up. */
+  .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 620ms var(--ease-out),
+      transform 620ms var(--ease-out);
+  }
+  .reveal[data-visible="true"] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-clip {
+    clip-path: inset(0 0 100% 0);
+    transition: clip-path 900ms var(--ease-in-out);
+  }
+  .reveal-clip[data-visible="true"] {
+    clip-path: inset(0 0 0 0);
+  }
+
+  /* A line of display type rising out of its own mask. The wrapper hides the
+     overflow; the inner span carries the motion. Direction-agnostic — the
+     travel is vertical, so it needs no RTL treatment. */
+  .mask-line {
+    display: block;
+    overflow: hidden;
+    /* Display leading is tighter than the glyphs, so the mask needs room or it
+       shears the tail off a 'y'. The negative margin gives it back to layout. */
+    padding-bottom: 0.22em;
+    margin-bottom: -0.22em;
+  }
+  .mask-line > span {
+    display: block;
+    transform: translateY(105%);
+    transition: transform 900ms var(--ease-out);
+  }
+  [data-visible="true"] > .mask-line > span,
+  .mask-line[data-visible="true"] > span {
+    transform: translateY(0);
+  }
+}
+
+/* --- Hover motion, gated ------------------------------------------------
+   Touch devices fire :hover on tap, so any motion behind a hover has to be
+   gated to a fine pointer or it triggers as a false positive. */
+@media (hover: hover) and (pointer: fine) {
+  .hover-zoom {
+    transition: transform 640ms var(--ease-out);
+  }
+  .group:hover .hover-zoom {
+    transform: scale(1.04);
+  }
+
+  .link-rule:hover,
+  a:hover .link-rule,
+  button:hover .link-rule {
+    background-size: 100% 1px;
+  }
+
+  /* The arrow travels toward the reading end of the line. */
+  .group:hover .nudge {
+    transform: translateX(6px);
+  }
+  [dir="rtl"] .group:hover .nudge {
+    transform: translateX(-6px);
+  }
+  /* A "back" arrow travels the other way. */
+  .group:hover .nudge-back {
+    transform: translateX(-6px);
+  }
+  [dir="rtl"] .group:hover .nudge-back {
+    transform: translateX(6px);
+  }
+}
+
+.nudge,
+.nudge-back {
+  display: inline-flex;
+  transition: transform 260ms var(--ease-out);
+}
+
+/* --- Depth on scroll ----------------------------------------------------
+   Scroll-driven animation runs off the main thread and needs no listener.
+   Progressive enhancement: browsers without it simply get a static frame. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .parallax {
+      animation: parallax-drift linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+  }
+}
+
+/* The scale only has to exceed the travel, or the drift would expose an edge.
+   Kept as tight as possible: every extra percent of scale is a percent of the
+   photograph cropped away. */
+@keyframes parallax-drift {
+  from {
+    transform: translateY(-1.5%) scale(1.04);
+  }
+  to {
+    transform: translateY(1.5%) scale(1.04);
+  }
+}
+
+/* --- Reduced motion -----------------------------------------------------
+   Gentler, not zero. Opacity and colour changes aid comprehension and stay;
+   travel, parallax and masked rises are removed. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .reveal-clip,
+  .mask-line > span {
+    transition-duration: 260ms;
+    transition-property: opacity;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  .parallax,
+  .marquee-track {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .pressable:active,
+  .group:hover .hover-zoom,
+  .group:hover .nudge,
+  .group:hover .nudge-back {
+    transform: none;
+  }
+}
+
+/* Thin, unobtrusive scrollbars on the horizontal galleries. */
+.scrollbar-hairline {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-limestone-deep) transparent;
+}
+.scrollbar-hairline::-webkit-scrollbar {
+  height: 3px;
+}
+.scrollbar-hairline::-webkit-scrollbar-thumb {
+  background: var(--color-limestone-deep);
+}
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
 }
