@@ -4,6 +4,8 @@ A fully bilingual (English LTR / Arabic RTL) B2B real estate agency site, built 
 portfolio demonstration. **Rawnaq is a fictional agency**; every property, figure,
 licence number and person is invented.
 
+**Live:** [rawnaq-real-estate.vercel.app](https://rawnaq-real-estate.vercel.app) — [English](https://rawnaq-real-estate.vercel.app/en) · [العربية](https://rawnaq-real-estate.vercel.app/ar)
+
 Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · zero runtime dependencies
 beyond the framework.
 
@@ -220,6 +222,15 @@ Every prompt carries a strict house-style block — warm earth palette, explicit
 
 ## Deploying to Vercel
 
-Import the repository — no configuration needed. Optionally set
-`NEXT_PUBLIC_SITE_URL` to the production origin so canonical URLs, the sitemap and
-Open Graph tags resolve absolutely.
+Import the repository — no configuration needed beyond one variable:
+
+```
+NEXT_PUBLIC_SITE_URL = https://your-domain.example
+```
+
+It makes canonical URLs, the sitemap and the Open Graph card resolve absolutely
+instead of falling back to the placeholder origin.
+
+Locale detection reads `x-vercel-ip-country`, which Vercel injects at the edge and
+which cannot be spoofed by a client — so the geography branch is inert locally and
+only takes effect once deployed.
