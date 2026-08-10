@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { isLocale, type Locale } from "@/i18n/config";
+import { isLocale, localeMeta, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n";
 import { site } from "@/lib/site";
 import { Hero } from "@/components/home/Hero";
@@ -62,7 +62,7 @@ export default async function HomePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Hero locale={typedLocale} dict={dict} />
-      <Marquee items={dict.home.marquee} />
+      <Marquee items={dict.home.marquee} dir={localeMeta[typedLocale].dir} />
       <Categories locale={typedLocale} dict={dict} />
       <Featured locale={typedLocale} dict={dict} />
       <Trust dict={dict} />

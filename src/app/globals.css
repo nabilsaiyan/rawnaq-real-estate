@@ -57,7 +57,12 @@
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 
+  /* Two keyframes rather than `animation-direction: reverse`, which never
+     applied: the `animate-*` utility emits the `animation` shorthand from
+     Tailwind's utilities layer, and the shorthand resets animation-direction
+     back to normal over anything set in the components layer. */
   --animate-marquee: marquee 110s linear infinite;
+  --animate-marquee-rtl: marquee-rtl 110s linear infinite;
 
   @keyframes marquee {
     from {
@@ -65,6 +70,15 @@
     }
     to {
       transform: translateX(-50%);
+    }
+  }
+
+  @keyframes marquee-rtl {
+    from {
+      transform: translateX(-50%);
+    }
+    to {
+      transform: translateX(0);
     }
   }
 }
@@ -196,11 +210,6 @@ html[dir="rtl"] {
   /* Directional glyphs (arrows, chevrons, carets) physically flip in RTL. */
   [dir="rtl"] .mirror-rtl {
     transform: scaleX(-1);
-  }
-
-  /* Marquees travel with the reading direction. */
-  [dir="rtl"] .marquee-track {
-    animation-direction: reverse;
   }
 
   /* Editorial eyebrow: hairline + small caps label. */
