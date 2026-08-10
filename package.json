@@ -6,7 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "placeholders": "node scripts/generate-placeholders.mjs",
+    "image-prompts": "node scripts/export-image-prompts.mjs",
+    "images:queue": "node scripts/build-image-queue.mjs",
+    "images:generate": "node ~/.claude/skills/chatgpt-images/generer.mjs --prompts images/prompts.json --journal images/journal.json",
+    "images:adopt": "node scripts/adopt-images.mjs"
   },
   "dependencies": {
     "next": "16.3.0",
